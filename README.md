@@ -14,12 +14,4 @@ This is a simple **To-Do List GUI app** made using **Java Swing** for internship
    ```bash
    javac ToDoApp.java
    java ToDoApp
-   ```
-
-## 🧰 Tools Used
-- Java (JDK 8+)
-- Swing (built-in GUI library)
-- IntelliJ IDEA CE
-
-## 👨‍💻 Made by
-A student practicing Java GUI concepts (Swing & Event Handling).
+   ``
